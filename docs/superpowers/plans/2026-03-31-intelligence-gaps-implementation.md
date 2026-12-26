@@ -420,7 +420,7 @@ def test_run_calibration_signal_thresholds_preserved_from_existing(tmp_path):
 - [ ] **Step 2: Run tests to verify they fail**
 
 ```bash
-cd /Users/kobig/Codes/Personals/atlassian-pm
+cd ~/Codes/Personals/atlassian-pm
 python3 -m pytest tests/scripts/test_calibrate.py -v 2>&1 | head -30
 ```
 
