@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.17.1] - 2026-04-19
+
+### Fixed
+
+- **`apm-map-dependencies`**: removed `ORDER BY` from the sprint JQL (HR2 violation).
+- **`apm-activity-report`**: replaced the hardcoded script path with `${CLAUDE_SKILL_DIR}`.
+- **`apm-standup-report`**, **`apm-sync-artifacts`**: added the missing `allowed-tools`.
+- **`apm-blueprint`**: updated 2 outdated reference paths (`verification-checklist.md`, `templates-core.md`).
+- **`apm-setup`**: the References section now lists its 3 reference files instead of claiming it has none.
+- **`apm-status`**: moved Step 3 (days left in sprint) back before Step 4.
+
+### Changed
+
+- **`apm-sync-artifacts`**: rewrote the description triggers and reworded the 3 approval gates; user confirmation is still required.
+- **`apm-create-task`**: reworded the description to third person.
+
 ## [3.17.0] - 2026-04-18
 
 ### Added
